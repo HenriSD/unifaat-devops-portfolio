@@ -1,0 +1,7 @@
+Portfolio API rodando na porta 3000
+---
+Container running:
+CONTAINER ID   IMAGE                  COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+56b8a69b6b59   portfolio-aula01:1.0   "docker-entrypoint.s…"   3 minutes ago   Up 3 minutes   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp   portfolio-test
+---
+API Response:
