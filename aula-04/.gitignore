@@ -1,0 +1,35 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+
+# Variaveis
+*.tfvars
+*.tfvars.json
+
+# Plan
+*.tfplan
+
+# Chaves SSH
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Evidencias
+evidencia-*.txt
+evidencia-*.json
+terraform-plan-output.txt
+
+# Credenciais AWS
+aws-creds.sh
